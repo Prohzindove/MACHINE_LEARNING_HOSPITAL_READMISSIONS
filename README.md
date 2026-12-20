@@ -1,5 +1,5 @@
 # Predicting 30-Day Hospital Readmission
-This BrightLearn case study uses Python in Databricks to examine whether information available at discharge can identify admissions likely to lead to a hospital return within 30 days. The analysis considers both how many readmissions a model detects and how much follow-up work its alerts would generate.
+This case study uses Python in Databricks to examine whether information available at discharge can identify admissions likely to lead to a hospital return within 30 days. The analysis considers both how many readmissions a model detects and how much follow-up work its alerts would generate.
 # Data and workflow
 The dataset contains 3,000 hospital admissions, including 866 that ended in a 30-day readmission (28.9%). The eight predictors cover age, recorded gender, admission type, length of stay, number of diagnoses, blood pressure, blood sugar and previous admissions.
 1. Audited missing values, duplicate rows, repeated admission IDs and numeric ranges.
